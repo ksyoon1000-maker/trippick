@@ -17,7 +17,10 @@ a.go{background:var(--accent);color:var(--btn-text)}a.watch{border:1px solid var
 </style></head><body><main>
 <h1>TripPick(트립픽)</h1><p class="intro">영상에서 본 숙소, 번호로 찾아 바로 예약해 보세요.</p>
 <input id="q" type="search" placeholder="번호나 이름으로 찾기 (예: 3, 여수)" aria-label="번호나 이름으로 찾기">
-<div id="list"><div class="item" data-no="12" data-k="속초 호텔 더블루테라 속초 바다를 바라보며 욕조를 즐길 수 있는 호텔"><img src="img/12.jpg" alt="" loading="lazy" width="72" height="128">
+<div id="list"><div class="item" data-no="13" data-k="경주 후연지한옥펜션 사극 촬영장처럼 아름다운 한옥 아이와 강아지 놀이터까지 있다고?"><img src="img/13.jpg" alt="" loading="lazy" width="72" height="128">
+<div><span class="no">13번</span><div class="name">경주 후연지한옥펜션</div><p class="desc">사극 촬영장처럼 아름다운 한옥 아이와 강아지 놀이터까지 있다고?</p>
+<div class="btns"><a class="btn go" href="https://trip.coupang.com/tp/products/112891308?src=1139000&amp;spec=10799999&amp;addtag=411&amp;ctag=112891308&amp;lptag=AF3626240" target="_blank" rel="noopener sponsored">예약하러 가기</a><a class="btn watch" href="https://youtube.com/shorts/3pDHrnBiJ2A" target="_blank" rel="noopener">영상 보기</a></div></div></div>
+<div class="item" data-no="12" data-k="속초 호텔 더블루테라 속초 바다를 바라보며 욕조를 즐길 수 있는 호텔"><img src="img/12.jpg" alt="" loading="lazy" width="72" height="128">
 <div><span class="no">12번</span><div class="name">속초 호텔 더블루테라</div><p class="desc">속초 바다를 바라보며 욕조를 즐길 수 있는 호텔</p>
 <div class="btns"><a class="btn go" href="https://trip.coupang.com/tp/products/10000000580416?src=1139000&amp;spec=10799999&amp;addtag=411&amp;ctag=10000000580416&amp;lptag=AF3626240" target="_blank" rel="noopener sponsored">예약하러 가기</a><a class="btn watch" href="https://youtube.com/shorts/Pz0QO1ForYA" target="_blank" rel="noopener">영상 보기</a></div></div></div>
 <div class="item" data-no="11" data-k="청화산한옥풀빌라 조선시대 양반들도 보면 부러워할 한옥 풀빌라"><img src="img/11.jpg" alt="" loading="lazy" width="72" height="128">
@@ -53,7 +56,7 @@ a.go{background:var(--accent);color:var(--btn-text)}a.watch{border:1px solid var
 <div class="item" data-no="1" data-k="제주 샐리스호텔 5만원대 가성비 고내해변 오션뷰 제주 샐리스호텔"><img src="img/1.jpg" alt="" loading="lazy" width="72" height="128">
 <div><span class="no">1번</span><div class="name">제주 샐리스호텔</div><p class="desc">5만원대 가성비 고내해변 오션뷰 제주 샐리스호텔</p>
 <div class="btns"><a class="btn go" href="https://link.coupang.com/a/ioNtwPpWpg" target="_blank" rel="noopener sponsored">예약하러 가기</a><a class="btn watch" href="https://youtube.com/shorts/s0gfBNPPgHQ" target="_blank" rel="noopener">영상 보기</a></div></div></div></div><p class="empty" id="none" hidden>찾는 항목이 없어요.</p>
-<footer>이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 일부 링크는 제휴 링크로, 링크를 통해 구매하면 채널이 수수료를 받을 수 있어요. 가격은 구매 시점에 따라 달라질 수 있어요.<br>마지막 업데이트 2026-12-16 15:17</footer>
+<footer>이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 일부 링크는 제휴 링크로, 링크를 통해 구매하면 채널이 수수료를 받을 수 있어요. 가격은 구매 시점에 따라 달라질 수 있어요.<br>마지막 업데이트 2026-12-18 18:11</footer>
 </main><script>
 const q=document.getElementById("q"),rows=[...document.querySelectorAll(".item")];
 q.oninput=()=>{const v=q.value.trim().toLowerCase();let n=0;for(const r of rows){const ok=!v||r.dataset.no===v.replace(/[^0-9]/g,"")&&/^\d+$/.test(v)||r.dataset.k.includes(v);r.hidden=!ok;n+=ok}document.getElementById("none").hidden=n>0};
